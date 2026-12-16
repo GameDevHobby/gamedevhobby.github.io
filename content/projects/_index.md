@@ -7,4 +7,4 @@ cascade:
   showTableOfContents: true
   heroStyle: basic
 ---
-This section contains my current projects.
+The games I'm working on now, followed by the ones I've made for game jams.

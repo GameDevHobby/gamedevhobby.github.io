@@ -10,7 +10,7 @@
         {{ $homepageImage = resources.Get . }}
       {{ end }}
       {{ if $homepageImage }}
-        <img class="w-full single_hero_basic nozoom"  alt="{{ $.Site.Params.name | default "GameDevHobby" }}"
+        <img class="w-full home-logo nozoom"  alt="{{ $.Site.Params.name | default "GameDevHobby" }}"
           src="{{ $homepageImage.RelPermalink }}" />
       {{ end }}
     {{ end }}
@@ -44,6 +44,23 @@
   </header>
   <section class="prose dark:prose-invert">{{ .Content }}</section>
 </article>
+{{/* Current games: every project that isn't a game jam entry */}}
+{{ $games := slice }}
+{{ range (where .Site.RegularPages "Section" "projects").ByDate.Reverse }}
+  {{ if not (in (default (slice) .Params.topics) "gamejam") }}
+    {{ $games = $games | append . }}
+  {{ end }}
+{{ end }}
+{{ with $games }}
+  <section>
+    <h2 class="mt-8 text-2xl font-extrabold mb-10">What I'm Working On</h2>
+    <div class="w-full grid gap-4 sm:grid-cols-2 md:grid-cols-3">
+      {{ range . }}
+        {{ partial "article-link/card.html" . }}
+      {{ end }}
+    </div>
+  </section>
+{{ end }}
 <section>
   {{ partial "recent-articles/main.html" . }}
 </section>

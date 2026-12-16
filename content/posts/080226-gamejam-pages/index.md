@@ -21,7 +21,12 @@ I also refreshed the main **Clone Station** project page so it better matches th
 - Split the Projects area so regular projects and game jam projects are easier to browse.
 - Expanded the Clone Station page with updated milestones, current status, and a clearer systems overview.
 
+![Catching a burglar in the dark in NightGuard](nightguard-gameplay.png)
+*NightGuard: somebody picked the wrong house.*
+
 ## Clone Station page refresh
+
+![A fight in Clone Station](clone-station.png)
 
 The Clone Station project page now includes:
 
@@ -37,10 +42,25 @@ I also added collaboration notes for my daughter, **Fae** (now 14), across these
 For the earlier projects, she created the title screens and cover art.
 By the time we reached **Unwritten.** and **Moth Breaks Everything!!**, she had become deeply involved in design and creative direction, including dialog, world ideas, character work, level design, and learning Blender to model the moth.
 
+{{< gallery >}}
+  <img src="garden-defender.jpg" class="grid-w33" alt="Garden Defender cover art"/>
+  <img src="nightguard.jpg" class="grid-w33" alt="NightGuard cover art"/>
+  <img src="boo.jpg" class="grid-w33" alt="Boo! cover art"/>
+  <img src="unwritten.jpg" class="grid-w50" alt="Unwritten. cover art"/>
+  <img src="moth-breaks-everything.jpg" class="grid-w50" alt="Moth Breaks Everything!! cover art"/>
+{{< /gallery >}}
+
+*Garden Defender, NightGuard, Boo!, Unwritten., and Moth Breaks Everything!!*
+
 ## Take a look
 
 You can browse the updated pages here:
 
-- [Projects](/projects/)
+- [Garden Defender](/projects/garden-defender/)
+- [NightGuard](/projects/nightguard/)
+- [Boo!](/projects/boo/)
+- [Unwritten.](/projects/unwritten/)
+- [Moth Breaks Everything!!](/projects/moth-breaks-everything/)
+- [All projects](/projects/)
 
 I will keep refining these pages over time as each game grows and as we continue building together.

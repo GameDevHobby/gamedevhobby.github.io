@@ -3,7 +3,7 @@ title: "Clone Station"
 date: 2025-05-11
 draft: false
 summary: "A retro-inspired top-down shooter set aboard a series of procedurally-generated space stations full of danger and secrets."
-description: "A retro-inspired top-down sci-fi shooter with procedural stations, escalating encounters, and an open beta now live on Google Play."
+description: "A retro-inspired top-down sci-fi shooter with procedural stations, escalating encounters, and plenty of clones. Out now on Google Play."
 topics: ["Clone Station"]
 showHero: true
 showAuthor: false
@@ -22,42 +22,64 @@ Runs are built around fast movement, room-to-room combat, and adapting your load
 
 ## Core Loop
 
-- Enter a run and clear combat encounters room by room.
-- Manage pressure from varied enemy types and room hazards.
-- Collect upgrades and improve your build as difficulty ramps.
-- Complete level objectives and chase better ratings.
+- Pick a level, gear up, and fight through it room by room.
+- Grab coins, keys, and health wherever you can find them.
+- Spend your coins on weapons and upgrades back on the ship.
+- Chase all three stars on every level.
 
-## Recent Milestones
+## The Worlds
 
-- **World 1 complete:** 10 playable levels now form a full first-world arc.
-- **New enemy roster:** added enemies with different weapons, speed, and health profiles.
-- **Input overhaul:** migrated to Unity's new Input System, including floating mobile joysticks.
-- **Balance pass:** tuned spawn rates, challenge pacing, and early-level onboarding.
-- **Open beta live:** current Android build is available on Google Play.
+### World 1: Helix Biotech
 
-## Systems and Tech
+A big, clean, very expensive cloning company where something has gone very wrong. Ten levels take you from the front desk, through nurseries, labs, and cryo storage, right down to the core.
 
-- **Procedural dungeon generation:** varied room layouts including circles, donuts, and expanded hallways.
-- **Environmental dressing:** a rule-driven prop system that keeps spaces readable and walkable.
-- **Progression framework:** level ratings and reward-oriented progression.
-- **Gameplay architecture:** event-driven systems and modular enemy behavior logic.
+![Fighting guards in the Helix Biotech station](helix-fight.jpg)
+*Company security isn't happy to see you.*
+
+### World 2: The Blackwake Run _(in development)_
+
+A fleet of smugglers with a bootleg clone printer, and the copies aren't coming out right. The lights barely work, the crew is worse than the guards at Helix, and something is hiding in the dark. Bring a flashlight.
+
+{{< loop src="blackwake-loop.mp4" alt="Fighting through dark rooms with a flashlight in World 2" caption="Exploring a dark deck on the Blackwake." >}}
+
+## What's In It
+
+- **Never the same station twice:** every run builds a new layout, with rooms, loot, and trouble in new places.
+- **Two weapons per run:** one gun and one melee weapon. Shotguns, assault rifles, axes, and more.
+- **The Ship Store:** spend your coins on new weapons and permanent upgrades between runs.
+- **Star challenges:** three goals on every level for anyone who wants to show off.
+- **Touch or gamepad:** floating joysticks on your phone, or plug in a controller.
 
 ---
 
 ## Screenshots
 
-_Explore the gritty neon-lit corridors, brutal combat zones, and creepy labs of Clone Station._
+{{< video "clone-station" "Clone Station gameplay" >}}
 
-![Gameplay Screenshot 1](shooting.png)
-*Combat pressure in one of the station's procedurally-generated encounter rooms.*
+_These are from the version I'm working on now, so some of it (World 2 and the new pixel art) isn't in the Google Play version yet._
+
+![A smuggler fight in World 2](blackwake-fight.jpg)
+*Not a great place to hang out.*
+
+![Crew bunks with space outside](blackwake-bunks.jpg)
+*Crew quarters on a smuggler ship.*
+
+![A dark corridor fight](blackwake-dark.jpg)
+*This is why you bring a flashlight.*
+
+{{< gallery >}}
+  <img src="helix-map.png" class="grid-w33" alt="The World 1 map"/>
+  <img src="loadout.png" class="grid-w33" alt="Choosing a gun and a melee weapon"/>
+  <img src="store.png" class="grid-w33" alt="The Ship Store"/>
+{{< /gallery >}}
 
 ---
 
 ## Status
 
-**Current Version:** Open Beta  
-**Build Scope:** World 1 complete (10 levels)  
-**Next Milestone:** Post-beta polish, balance updates, and subsequent world development  
+**Current Stage:** Released  
+**Out Now:** World 1 (10 levels) and the Ship Store  
+**Next Milestone:** World 2 and a whole new coat of pixel art  
 **Platforms:** Android (Google Play)  
 **Engine:** Unity
 

@@ -1,0 +1,8 @@
+{{- /* Short silent gameplay loop from the page bundle: {{< loop src="clip.mp4" alt="..." >}} */ -}}
+{{- $video := .Page.Resources.GetMatch (.Get "src") -}}
+{{- if not $video -}}{{- errorf "loop shortcode: %q not found (%s)" (.Get "src") .Position -}}{{- else -}}
+<figure>
+  <video class="my-0 rounded-md w-full" src="{{ $video.RelPermalink }}" autoplay muted loop playsinline controls preload="metadata" aria-label="{{ .Get "alt" }}"></video>
+  {{- with .Get "caption" }}<figcaption>{{ . | markdownify }}</figcaption>{{ end }}
+</figure>
+{{- end -}}
