@@ -1,0 +1,6 @@
+/* Home page logo: crop the empty space around the artwork */
+.home-logo {
+  aspect-ratio: 3 / 1;
+  object-fit: cover;
+  object-position: 50% 60%;
+}

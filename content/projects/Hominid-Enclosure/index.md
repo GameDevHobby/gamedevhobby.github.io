@@ -29,16 +29,14 @@ Your job is to keep the dispensers full, the floor clean and the mood high. Happ
 - Spend research on beds, toilets, showers, toys, drones and upgrades.
 - Keep everyone healthy, or the Galactic Welfare Bureau confiscates them.
 
-## Features
+## What's In It
 
-- **Utility AI:** each human scores every action from their needs and personality traits, then picks the best one.
-- **Six needs:** hunger, energy, bladder, hygiene, social and fun, plus mood, health and moodlets.
-- **Social layer:** humans seek each other out, chat, build relationships and sometimes start families.
-- **Hygiene and decay:** accidents, crumbs and illness spread when the enclosure gets dirty.
-- **Alien tools:** drop food, place toys, use the spray tank, and fire the Medi-Ray.
-- **Traits:** Lazy, Social, Clean Freak, Glutton, Playful and Hardy.
-- **Environment:** a day/night cycle, a thermostat, and events like solar flares, coolant leaks, spore drifts and meteor showers.
-- **Research lab:** unlock upgrades with research earned from happy, well-observed specimens.
+- **Humans with minds of their own:** they get hungry, tired, lonely, bored, and grubby, and they decide what to do about it. Sometimes they even decide well.
+- **Personalities:** Lazy, Social, Clean Freak, Glutton, Playful, and Hardy.
+- **Relationships:** they chat, make friends, and sometimes start families.
+- **Alien tools:** drop food, hand out toys, hose everybody down with the spray tank, and fire the Medi-Ray at anyone who looks ill.
+- **Things going wrong:** solar flares, coolant leaks, spore drifts, and meteor showers.
+- **The Research Lab:** happy humans earn you research. Spend it on beds, showers, cleaning drones, and more humans.
 
 ## Controls
 
@@ -50,16 +48,29 @@ Your job is to keep the dispensers full, the floor clean and the mood high. Happ
 | `T` | Research Lab |
 | `F` | Follow the selected human |
 | `Space`, `,` `.` `/` | Pause and game speed |
-| `G` | Needs debug overlay |
+| `G` | Show everybody's needs |
 
 ## Screenshots
 
+{{< video "hominid-enclosure" "Hominid Enclosure gameplay" >}}
+
 ![Hominid Enclosure gameplay with the inspector open](screenshot-01.png)
 
-## Tech
+![The inspector showing what a human named Linda is up to](inspector.png)
+*Linda is having a great day. Linda is also on her way to the toilet.*
 
-Built with [Three.js](https://threejs.org/) as a single static page: no build step, grid A* pathfinding, and procedural
-low-poly characters with no faces or clothes, just hair and the occasional hat. Sound effects are synthesized live with the Web Audio API.
+![The Research Lab](research-lab.png)
+*The Research Lab, where all that research goes.*
+
+## Collaboration
+
+My daughter **Fae** got this one off the ground. I had a board full of ideas for an alien zoo game and no game to go with it, so she took the board and came back with the playable prototype you see here.
+
+## Status
+
+**Current Stage:** Playable prototype  
+**What's Next:** I'm experimenting with a bigger version and figuring out which parts are the most fun  
+**Platforms:** Browser (best on a desktop)
 
 ## Links
 
