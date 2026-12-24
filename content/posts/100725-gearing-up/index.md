@@ -36,7 +36,7 @@ Why it matters:
 
 It was a bit of work to retrofit everything, but it's a solid foundation going forward.
 
-![Floating Joysticks](joysticks.gif)
+{{< loop src="joysticks-loop.mp4" alt="Running around a station with the floating on-screen joysticks" >}}
 
 ---
 

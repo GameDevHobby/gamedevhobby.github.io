@@ -17,6 +17,9 @@ github = "https://github.com/GameDevHobby/"
 itch-io = "https://gamedevhobby.itch.io/"
 youtube = "https://www.youtube.com/@GameDevHobby"
 bluesky = "https://bsky.app/profile/gamedevhobby.bsky.social"
+mastodon = "https://mastodon.gamedev.place/@GameDevHobby"
+threads = "https://www.threads.com/@gamedevhobby"
+instagram = "https://www.instagram.com/gamedevhobby/"
 email = "mailto:christopher.gheen+gamedevhobby@gmail.com"
 
 ["params.author"]
